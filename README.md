@@ -127,7 +127,7 @@ Provides an overview of loan amounts, collections, total loans, and state-wise l
 ### Dashboard 2 – Branch Performance & Risk Analytics
 Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer age groups, loan status, and maturity distribution.
 
-Dashboard 2 - Branch Performance and Risk Analysis
+- <a href="[https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard1.png](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard2.png)">Dashboard 2 Branch Performance and Risk Analysis</a>
 
 ### Dashboard 3 – Credit Grade & Disbursement Trends
 Displays interest revenue, default counts, delinquent clients, credit grade distribution, product groups, and monthly disbursement trends.
