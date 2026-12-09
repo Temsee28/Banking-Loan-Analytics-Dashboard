@@ -123,7 +123,7 @@ The dashboard provides business insights into lending performance, repayment tre
 #### Dashboard 1 – Executive Overview & Geographic Distribution
 Provides an overview of loan amounts, collections, total loans, and state-wise loan distribution.
 
-- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard1.png">Dashboard 1 Executive Overview</a>
+![PowerBI Dashboard1](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard1.png)
 
 #### Dashboard 2 – Branch Performance & Risk Analytics
 Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer age groups, loan status, and maturity distribution.
