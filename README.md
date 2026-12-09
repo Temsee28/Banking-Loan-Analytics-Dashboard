@@ -1,2 +1,2 @@
-#🏦 Banking Loan Analytics Dashboard
+#Banking Loan Analytics Dashboard
 Power BI Microsoft Excel Data Analytics
