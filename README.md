@@ -132,4 +132,5 @@ Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer
 ### Dashboard 3 – Credit Grade & Disbursement Trends
 Displays interest revenue, default counts, delinquent clients, credit grade distribution, product groups, and monthly disbursement trends.
 
-Dashboard 3 - Credit Grade and Monthly Trends
+- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard3.png">Dashboard 3 Credit Grade and Monthly Trends</a>
+
