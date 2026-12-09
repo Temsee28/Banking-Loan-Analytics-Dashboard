@@ -119,18 +119,50 @@ The dashboard provides business insights into lending performance, repayment tre
 - Designed charts for loan distribution, branch performance, credit grades, and monthly trends.
 
 ## 5. Dashboard Previews
-### Dashboard 1 – Executive Overview & Geographic Distribution
+### Power BI Dashboards
+#### Dashboard 1 – Executive Overview & Geographic Distribution
 Provides an overview of loan amounts, collections, total loans, and state-wise loan distribution.
 
 - <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard1.png">Dashboard 1 Executive Overview</a>
 
-### Dashboard 2 – Branch Performance & Risk Analytics
+#### Dashboard 2 – Branch Performance & Risk Analytics
 Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer age groups, loan status, and maturity distribution.
 
 - <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard2.png">Dashboard 2 Branch Performance and Risk Analysis</a>
 
-### Dashboard 3 – Credit Grade & Disbursement Trends
+#### Dashboard 3 – Credit Grade & Disbursement Trends
 Displays interest revenue, default counts, delinquent clients, credit grade distribution, product groups, and monthly disbursement trends.
 
 - <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard3.png">Dashboard 3 Credit Grade and Monthly Trends</a>
 
+### Excel Dashboard
+- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Excel_Dashboard.png">Excel Dashboard</a>
+
+### Tableau Dashboard
+- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Tableau_Dashboard.png">Tableau Dashboard</a>
+## 6. Key Business Insights
+**Seasonal Disbursement Trends:** March recorded the highest loan disbursement at ₹146M, followed by September at ₹107M. April recorded the lowest disbursement at ₹17M.
+
+**Loan Verification Opportunity:** Approximately 16.9K loans are classified as unverified. Improving verification processes may help strengthen loan portfolio monitoring.
+
+**Customer Demographics:** Customers aged 26–45 account for approximately 45K loans, representing around 68.7% of the total loan portfolio.
+
+**Product Concentration:** The XLG product group represents approximately 87% of total loans, indicating a significant concentration in this category.
+
+**Loan Tenure:** 36-month loans account for approximately 46K records, compared with 20K for 60-month loans.
+
+## 7. Repository Structure
+Banking-Loan-Analytics-Dashboard/
+│
+├── Banking Loan Analytics Dashboard.pbix
+│
+├── Banking_Loan_analytics_data.xlsx
+│
+├── Dashboards
+|
+└── README.md
+
+## 8. Conclusion
+This project demonstrates how Microsoft Excel and Power BI can be used to analyze banking loan data and develop an interactive business intelligence dashboard.
+
+It provides insights into loan disbursements, collections, branch performance, customer demographics, and credit risk metrics to support data-driven business decisions
