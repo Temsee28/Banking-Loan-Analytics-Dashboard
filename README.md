@@ -9,3 +9,11 @@ Microsoft Excel was used for data cleaning and preprocessing, while Power BI was
 This project focuses on analyzing loan disbursements, collections, branch-level revenue, customer demographics, loan status, and credit risk metrics across different regions of India.
 
 The dashboard provides business insights into lending performance, repayment trends, and loan portfolio distribution.
+
+## 2. Key Performance Indicators (KPIs)
+### Dashboard 1 – Executive Overview
+- Total Loan Amount: ₹750.97 Million
+- Total Loans: 65,535
+- Total Collection: ₹814.9 Million
+- Disbursement Period: 2016–2020
+- Geographic Analysis: State-wise loan distribution across India.
