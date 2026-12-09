@@ -128,18 +128,21 @@ Provides an overview of loan amounts, collections, total loans, and state-wise l
 #### Dashboard 2 – Branch Performance & Risk Analytics
 Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer age groups, loan status, and maturity distribution.
 
-- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard2.png">Dashboard 2 Branch Performance and Risk Analysis</a>
+![PowerBI Dashboard2](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard2.png)
 
 #### Dashboard 3 – Credit Grade & Disbursement Trends
 Displays interest revenue, default counts, delinquent clients, credit grade distribution, product groups, and monthly disbursement trends.
 
-- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard3.png">Dashboard 3 Credit Grade and Monthly Trends</a>
+![PowerBI Dashboard3](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/PowerBI_Dashboard3.png)
 
 ### Excel Dashboard
-- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Excel_Dashboard.png">Excel Dashboard</a>
+
+![Excel Dashboard](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Excel_Dashboard.png)
 
 ### Tableau Dashboard
-- <a href="https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Tableau_Dashboard.png">Tableau Dashboard</a>
+
+![Tableau Dashboard1](https://github.com/Temsee28/Banking-Loan-Analytics-Dashboard/blob/main/Tableau_Dashboard.png)
+
 ## 6. Key Business Insights
 **Seasonal Disbursement Trends:** March recorded the highest loan disbursement at ₹146M, followed by September at ₹107M. April recorded the lowest disbursement at ₹17M.
 
